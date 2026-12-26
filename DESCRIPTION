@@ -11,3 +11,4 @@ NeedsCompilation: no
 Packaged: 2026-12-26 12:06:33 UTC; fdumont
 Author: Florent Dumont [aut, cre]
 Maintainer: Florent Dumont <florent.dumont@universite-paris-saclay.fr>
+Config/roxygen2/version: 8.1.2
