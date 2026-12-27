@@ -8,7 +8,7 @@ License: GPL-3
 Depends: R (>= 4.6)
 Encoding: UTF-8
 NeedsCompilation: no
-Packaged: 2026-12-26 12:06:33 UTC; fdumont
+Packaged: 2026-12-27 14:38:31 UTC; fdumont
 Author: Florent Dumont [aut, cre]
 Maintainer: Florent Dumont <florent.dumont@universite-paris-saclay.fr>
 Config/roxygen2/version: 8.1.2
